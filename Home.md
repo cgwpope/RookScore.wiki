@@ -17,3 +17,7 @@ ScoresheetHeader -> Get last round's cumulative scores
 PlayRound - outcome of a round should be a Round (per-round scores and potentially game-specific data)
 
 
+Other things to do at the same time:
+- Ensure Game/Rounds/RoundData can be serialized (permit saving historical games on-device, upload for later)
+- Surround games with metadata (Played date/time, submitted date/time)
+- Use Game/Round/RoundData serialization format for bluetooth observation
